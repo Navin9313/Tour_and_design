@@ -1,0 +1,180 @@
+//     <div className="relative w-full h-[820px] overflow-hidden">
+    //     {/* Background Video */}
+    //     <video
+    //         autoPlay
+    //         muted
+    //         loop
+    //         playsInline
+    //         className="absolute top-0 left-0 w-full h-full object-cover z-0"
+    //     >
+    //         <source src={Tourvideo} type="video/mp4" />
+    //         Your browser does not support the video tag.
+    //     </video>
+
+    //     {/* Dark Overlay */}
+    //     <div className="absolute top-0 left-0 w-full h-full bg-black/40 z-10" />
+
+    //     {/* Overlay Content */}
+    //     <div className="relative z-20 text-white">
+    //         {/* Place all your logo/nav/content here */}
+    //         <div className='grid grid-cols-[50%_auto] lg:grid-cols-[15%_65%_auto]'>
+    //             <div className='flex lg:justify-center'>
+    //                 <img src={Tourlogo} className='w-[120px] h-[120px] rounded-lg' alt="Tour Logo" />
+    //             </div>
+    //             <div className='p-4 hidden lg:block'>
+    //                 <ul className='flex justify-center gap-8 text-white text-[22px] font-semibold vid'>
+    //                     <li className='vide'>Home</li>
+    //                     <li className='vide'>Hotels</li>
+    //                     <li className='vide'>Experience</li>
+    //                     <li className='vide'>About Us</li>
+    //                     <li className='vide'>Contact Us</li>
+    //                 </ul>
+    //             </div>
+    //             <div className='flex justify-center p-4 hidden lg:block'>
+    //                 <button className='w-[180px] h-[35px] bg-gradient-to-r from-purple-500 via-pink-500 to-red-500 hover:from-blue-700 hover:to-red-500 text-white font-semibold'>
+    //                     Log In
+    //                 </button>
+    //             </div>
+    //             <div className='block lg:hidden flex justify-end p-[30px] items-center'>
+    //                 <i className="fa-solid fa-bars text-[35px]"></i>
+    //             </div>
+    //         </div>
+
+    //         <div className='grid grid-cols-1 lg:grid-cols-[70%_auto] p-4 lg:mt-5'>
+    //             <div>
+    //                 <p className='text-[60px] text-white font-semibold'>
+    //                     Discover your journey.
+    //                     <br />
+    //                     <span className='text-[60px]'>Embrace the adventure waiting just beyond the horizon.</span>
+    //                 </p>
+    //                 <p className='text-white text-[30px] font-semibold'>
+    //                     Where will the road take you next? Find your path with us.
+    //                 </p>
+    //             </div>
+    //         </div>
+
+    //         <div className='grid grid-cols-1 p-4'>
+    //             <div className='card rounded-lg md:w-[740px] lg:w-[800px] !hidden md:!block'>
+    //                 <div className='card-body'>
+    //                     <div className='row'>
+    //                         <div className='col-md-3 col-lg-3'>
+    //                             <label>Check In :</label>
+    //                             <input type="date" className='form-control' />
+    //                         </div>
+    //                         <div className='col-md-3 col-lg-3'>
+    //                             <label>Check Out :</label>
+    //                             <input type="date" className='form-control' />
+    //                         </div>
+    //                         <div className='col-md-3 col-lg-3'>
+    //                             <label>Member : </label>
+    //                             <input type="number" className='form-control' placeholder='Enter Member..' />
+    //                         </div>
+    //                         <div className='col-md-3 col-lg-3 p-3'>
+    //                             <button className='btn btn-primary w-full'>Check Availability</button>
+    //                         </div>
+    //                     </div>
+    //                 </div>
+    //             </div>
+
+    //             <div className='block md:hidden'>
+    //                 <button className='bg-blue-800 text-white font-semibold px-4 py-2 rounded-lg hover:bg-white hover:text-blue-700 transition-colors duration-300 ease-in-out'>
+    //                     Check Availability
+    //                 </button>
+    //             </div>
+    //         </div>
+    //     </div>
+    // </div>
+
+
+    // filterhotel.jsx
+
+    {/* {hotellist.length === 0 ? (
+                        <p className="text-xl text-gray-700">No hotels match your search.</p>
+                        ) : (
+                        hotellist.map((val, i) => (
+                            <div className="col-sm-6 col-md-4 col-lg-3 flex justify-center">
+                                <div key={i} className="card shadow-xl rounded-xl overflow-hidden w-[340px]">
+                                    <img
+                                    src={val.img}
+                                    alt={val.name}
+                                    className="h-[200px] w-full object-cover"
+                                    />
+                                    <div className="card-body p-4">
+                                        <p className="font-semibold text-lg mb-2">{val.name}</p>
+                                            <div className="flex justify-between items-center">
+                                                <p className="text-gray-700 font-medium">₹{val.price} / night</p>
+                                                <button className="px-3 py-1 bg-blue-600 text-white rounded-lg hover:bg-blue-700" onClick={()=>navigate(`/payment?price=${val.price}`)}>
+                                                    Book Now
+                                                </button>
+                                            </div>
+                                    </div>
+                                </div>
+                            </div>
+                        ))
+                    )} */}
+
+
+
+
+
+                <div className="row flex flex-wrap justify-center gap-6 px-4">
+                    
+                    {/* {
+                        hotellist.length === 0 ? (
+                            <p className="text-xl text-gray-700">No hotels match your search.</p>
+                        ) : one ? (
+                            filterprize.map((val,i)=>(
+                                <div className='col-sm-6 col-md-4 col-lg-3 flex justify-center'>
+                                    <div key={i} className='card shadow-xl rounded-xl overflow-hidden w-[340px]'>
+                                        <img src={val.img} alt={val.name} className='w-full h-[200px] object-cover' />
+                                        <div className='card-body p-4'>
+                                            <p className='font-semibold text-lg mb-2'>{val.name}</p>
+                                            <div className='flex justify-between items-center'>
+                                                <p className='text-gray-700 font-medium'>₹{val.price} / night</p>
+                                                <button className="px-3 py-1 bg-blue-600 text-white rounded-lg hover:bg-blue-700" onClick={()=>navigate(`/payment?price=${val.price}`)}>
+                                                    Book Now
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            ))
+                        ) : two ? (
+                            filterprize.map((val,i)=>(
+                                <div className='col-sm-6 col-md-4 col-lg-3 flex justify-center'>
+                                    <div key={i} className='card shadow-xl rounded-xl overflow-hidden w-[340px]'>
+                                        <img src={val.img} alt={val.name} className='w-full h-[200px] object-cover'/>
+                                        <div className='card-body p-4'>
+                                            <p className='font-semibold text-lg mb-2'>{val.name}</p>
+                                            <div className='flex justify-between items-center'>
+                                                <p className='text-gray-700 font-medium'>₹{val.price} / night</p>
+                                                <button className="px-3 py-1 bg-blue-600 text-white rounded-lg hover:bg-blue-700" onClick={()=>navigate(`/payment?price=${val.price}`)}>
+                                                    Book Now
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            ))
+                        ) : hotellist.map((val,i)=>(
+                            <div className='col-sm-6 col-md-4 col-lg-3 flex justify-center'>
+                                <div key={i} className='card shadow-xl rounded-xl overflow-hidden w-[340px]'>
+                                    <img src={val.img} alt={val.name} className='w-full h-[200px] object-cover'/>
+                                    <div className='card-body p-4'>
+                                        <p className='font-semibold text-lg mb-2'>{val.name}</p>
+                                        <div className='flex justify-between items-center'>
+                                            <p className='text-gray-700 font-medium'>₹{val.price} / night</p>
+                                            <button className="px-3 py-1 bg-blue-600 text-white rounded-lg hover:bg-blue-700" onClick={()=>navigate(`/payment?price=${val.price}`)}>
+                                                Book Now
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        ))
+                    } */}
+                </div>
+
+
+

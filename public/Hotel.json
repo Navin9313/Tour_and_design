@@ -1,0 +1,37 @@
+[
+    {
+        "img": "https://www.imghoteles.com/wp-content/uploads/sites/1709/nggallery/desktop-pics//2_lucero.jpg",
+        "name": "ITC Grand Central, Mumbai - a Luxury Collection Hotel",
+        "id":1,
+        "price":2000,
+        "members":4
+    },
+    {
+        "img":"https://media-cdn.tripadvisor.com/media/photo-s/07/58/29/a4/four-seasons-hotel-hong.jpg",
+        "name": "Bloom Hotel - Worli",
+        "id":2,
+        "price":2000,
+        "members":2
+    },
+    {
+        "img":"https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg?cs=srgb&dl=pexels-pixabay-258154.jpg&fm=jpg",
+        "name": "Bloom Hotel - Juhu",
+        "id":3,
+        "price":2000,
+        "members":5
+    },
+    {
+        "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQokpKU2j00L2W_3dXSlAdX_rXulJ1JOeKPDu7jFjbu4sJCzxZ46BkhPANkDCv5ajyQJ34&usqp=CAU",
+        "name": "The Fern - Surat",
+        "id":4,
+        "price":2000,
+        "members":1
+    },
+    {
+        "img":"https://media-cdn.tripadvisor.com/media/photo-s/07/e2/d4/ca/four-seasons-hotel-hong.jpg",
+        "name": "Way Wait,Palanpur - a Luxury Collection Hotel",
+        "id":5,
+        "price":2000,
+        "members":4
+    }
+]
